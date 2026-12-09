@@ -4,7 +4,7 @@
 Institución Universitaria de Colombia · Ingeniería de Sistemas · 2026
 **Autora:** Maritza Lutder Velásquez · **Docente:** Amaury Giovanni Méndez Aguirre
 
-🔗 **App en línea:** `PEGAR_AQUI_URL_DE_STREAMLIT`
+🔗 **App en línea:** ``https://contaia-maritza.streamlit.app/"
 🎥 **Video de sustentación:** `PEGAR_AQUI_URL_DEL_VIDEO`
 
 ---
