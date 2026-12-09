@@ -1,0 +1,232 @@
+{
+  "n_entrenamiento": 2042,
+  "n_prueba": 523,
+  "modelos": {
+    "regresion_logistica": {
+      "exactitud": 0.795,
+      "f1_macro": 0.749,
+      "exactitud_por_estilo": {
+        "con_errores": 0.596,
+        "corto": 0.789,
+        "formal": 0.83,
+        "informal": 0.747
+      }
+    },
+    "red_neuronal_mlp": {
+      "exactitud": 0.824,
+      "f1_macro": 0.788,
+      "exactitud_por_estilo": {
+        "con_errores": 0.617,
+        "corto": 0.842,
+        "formal": 0.864,
+        "informal": 0.747
+      }
+    },
+    "red_embeddings_numpy": {
+      "exactitud": 0.805,
+      "f1_macro": 0.758,
+      "exactitud_por_estilo": {
+        "con_errores": 0.66,
+        "corto": 0.737,
+        "formal": 0.83,
+        "informal": 0.787
+      }
+    }
+  },
+  "red_embeddings_numpy": {
+    "vocabulario": 1145,
+    "parametros": 39727,
+    "curva_perdida": [
+      1.7681,
+      0.1123,
+      0.0242,
+      0.0123,
+      0.0126,
+      0.0075,
+      0.0058,
+      0.0061,
+      0.0051,
+      0.0051,
+      0.0049,
+      0.0042,
+      0.0059,
+      0.0044,
+      0.0045,
+      0.0044,
+      0.0046,
+      0.0042,
+      0.0045,
+      0.0038,
+      0.0057,
+      0.0031,
+      0.0038,
+      0.0033,
+      0.0034,
+      0.0032,
+      0.0036,
+      0.0035,
+      0.0036,
+      0.0032,
+      0.0027,
+      0.0032,
+      0.003,
+      0.0036,
+      0.0029,
+      0.0028,
+      0.0028,
+      0.0028,
+      0.0028,
+      0.0031
+    ]
+  },
+  "mlp_sklearn": {
+    "entradas": 5220,
+    "parametros": 670223,
+    "curva_perdida": [
+      1.8752,
+      0.3385,
+      0.0479,
+      0.019,
+      0.0133,
+      0.0113,
+      0.0103,
+      0.0096,
+      0.0092,
+      0.0088,
+      0.0085,
+      0.0082,
+      0.008,
+      0.0078,
+      0.0076,
+      0.0075,
+      0.0073,
+      0.0072,
+      0.0071,
+      0.007,
+      0.0069,
+      0.0068,
+      0.0067,
+      0.0066,
+      0.0065,
+      0.0064,
+      0.0064,
+      0.0063,
+      0.0062,
+      0.0062,
+      0.0061,
+      0.006
+    ]
+  },
+  "kmeans": {
+    "k": 15,
+    "ARI": 0.123,
+    "pureza": 0.416,
+    "terminos_por_grupo": {
+      "0": [
+        "devolucion",
+        "nota",
+        "ventas",
+        "credito",
+        "parte"
+      ],
+      "1": [
+        "arreglo",
+        "puerta",
+        "local",
+        "nevera",
+        "arreglaron"
+      ],
+      "2": [
+        "pagina",
+        "diseno",
+        "web",
+        "honorarios",
+        "hizo"
+      ],
+      "3": [
+        "computador",
+        "mantenimiento",
+        "preventivo",
+        "portatil",
+        "contabilidad"
+      ],
+      "4": [
+        "oficina",
+        "compra",
+        "escritorio",
+        "estanteria",
+        "arrendamiento"
+      ],
+      "5": [
+        "venta",
+        "ingreso",
+        "mercancia",
+        "mayor",
+        "cobijas"
+      ],
+      "6": [
+        "asesoria",
+        "juridica",
+        "pago",
+        "consultor",
+        "tributaria"
+      ],
+      "7": [
+        "pago",
+        "impuesto",
+        "servicio",
+        "timbre",
+        "nomina"
+      ],
+      "8": [
+        "poliza",
+        "seguro",
+        "mercancia",
+        "incendio",
+        "contra"
+      ],
+      "9": [
+        "arriendo",
+        "bodega",
+        "local",
+        "comercial",
+        "pague"
+      ],
+      "10": [
+        "prestamo",
+        "intereses",
+        "bancario",
+        "lones",
+        "ganados"
+      ],
+      "11": [
+        "reparto",
+        "camioneta",
+        "mantenimiento",
+        "vehicular",
+        "impuesto"
+      ],
+      "12": [
+        "compra",
+        "rendimientos",
+        "internet",
+        "contador",
+        "intereses"
+      ],
+      "13": [
+        "empleados",
+        "transporte",
+        "auxilio",
+        "basuras",
+        "pago"
+      ],
+      "14": [
+        "impresora",
+        "reparacion",
+        "adquisicion",
+        "multifuncional",
+        "aire"
+      ]
+    }
+  }
+}
