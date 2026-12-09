@@ -202,7 +202,7 @@ with t_rag:
                                 help="Baja para respuestas exactas (normas, cálculos); alta para textos creativos.")
         top_p = c2.slider("Top-p", 0.1, 1.0, 0.9, 0.05, help="Probabilidad acumulada de los tokens candidatos.")
         top_k = c3.slider("Top-k", 1, 100, 40, help="Cantidad máxima de tokens candidatos en cada paso.")
-        max_tok = c4.slider("Máx. tokens de salida", 100, 2000, 700, 50, help="Limita la extensión y el costo.")
+        max_tok = c4.slider("Máx. tokens de salida", 100, 4000, 2000, 50, help="Limita la extensión y el costo.")
         k = st.slider("Fragmentos a recuperar (k)", 2, 6, 4, help="Más fragmentos = más contexto, pero más tokens de entrada.")
     params = Parametros(temperatura, top_p, top_k, max_tok)
     if st.button("Preguntar", type="primary") and pregunta.strip():
